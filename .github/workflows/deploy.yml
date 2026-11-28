@@ -23,13 +23,13 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
 
       - name: 블로그·GitHub 데이터 가져오기
         run: node scripts/update-data.mjs
@@ -43,7 +43,8 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data.json
             git commit -m "chore: 데이터 자동 갱신"
-            git push
+            git pull --rebase || true
+            git push || echo "push 실패: 다음 실행 때 다시 시도합니다"
           fi
 
       - uses: actions/configure-pages@v5
@@ -57,5 +58,15 @@ jobs:
           name: github-pages
           path: _site
 
+      # GitHub이 방금 올린 파일을 바로 못 찾는 일이 가끔 있어, 실패하면 30초 뒤 한 번 더 배포합니다.
       - id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: 배포 재시도 전 대기
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
