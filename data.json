@@ -94,24 +94,24 @@
     "publicRepos": 8,
     "repos": [
       {
-        "name": "Hangeul245.github.io",
-        "url": "https://github.com/Hangeul245/Hangeul245.github.io",
-        "description": "포트폴리오",
-        "language": "HTML",
-        "stars": 0,
-        "forks": 0,
-        "pushedAt": "2026-11-29",
-        "commits": 78
-      },
-      {
         "name": "AIDR",
         "url": "https://github.com/Hangeul245/AIDR",
         "description": "AI 기반 통합 백신",
         "language": "Python",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-11-28",
-        "commits": 18
+        "pushedAt": "2026-11-30",
+        "commits": 20
+      },
+      {
+        "name": "Hangeul245.github.io",
+        "url": "https://github.com/Hangeul245/Hangeul245.github.io",
+        "description": "포트폴리오",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-11-30",
+        "commits": 79
       },
       {
         "name": "SCSP",
