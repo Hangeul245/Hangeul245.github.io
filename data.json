@@ -3,12 +3,8 @@
     "title": "안네의 디ㅈITㅓㄹ일기",
     "url": "https://hangeulsprogram.tistory.com/",
     "since": "2023-08-30",
-    "total": 64,
+    "total": 67,
     "categories": [
-      {
-        "name": "Project",
-        "count": 23
-      },
       {
         "name": "Reversing",
         "count": 11
@@ -26,6 +22,10 @@
         "count": 4
       },
       {
+        "name": "Project",
+        "count": 4
+      },
+      {
         "name": "Python",
         "count": 3
       },
@@ -35,12 +35,30 @@
       },
       {
         "name": "세미나",
-        "count": 2
+        "count": 3
       }
     ],
     "recent": [
       {
-        "title": "개인 프로젝트 - AIDR(18: 정상 기준선 채점)",
+        "title": "개인 프로젝트 - 억텐민수",
+        "url": "https://hangeulsprogram.tistory.com/73",
+        "date": "2026-12-02",
+        "category": "Project"
+      },
+      {
+        "title": "2026 ACDC - 보안 제품 전시",
+        "url": "https://hangeulsprogram.tistory.com/72",
+        "date": "2026-12-01",
+        "category": "세미나"
+      },
+      {
+        "title": "개인 프로젝트 - AIDR(19: 판정 엔진과 격리/복구)",
+        "url": "https://hangeulsprogram.tistory.com/71",
+        "date": "2026-12-01",
+        "category": "Project/AIDR"
+      },
+      {
+        "title": "개인 프로젝트 - AIDR(18: 3주차 통합 점검)",
         "url": "https://hangeulsprogram.tistory.com/70",
         "date": "2026-11-29",
         "category": "Project/AIDR"
@@ -68,31 +86,23 @@
         "url": "https://hangeulsprogram.tistory.com/66",
         "date": "2026-11-27",
         "category": "Project/AIDR"
-      },
-      {
-        "title": "개인 프로젝트 - AIDR(15: EMBER2024 벡터화)",
-        "url": "https://hangeulsprogram.tistory.com/65",
-        "date": "2026-11-26",
-        "category": "Project/AIDR"
-      },
-      {
-        "title": "개인 프로젝트 - AIDR(14: MalwareBazaar 해시 수집, PE 특징 기준선)",
-        "url": "https://hangeulsprogram.tistory.com/64",
-        "date": "2026-11-25",
-        "category": "Project/AIDR"
-      },
-      {
-        "title": "개인 프로젝트 - AIDR(13: 스캐너에 YARA 붙이기)",
-        "url": "https://hangeulsprogram.tistory.com/63",
-        "date": "2026-11-24",
-        "category": "Project/AIDR"
       }
     ]
   },
   "github": {
     "user": "Hangeul245",
-    "publicRepos": 8,
+    "publicRepos": 9,
     "repos": [
+      {
+        "name": "tention-minsu",
+        "url": "https://github.com/Hangeul245/tention-minsu",
+        "description": "억텐민수 - 억텐션 컨텐츠 내 경로 손민수 하기",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-02",
+        "commits": 22
+      },
       {
         "name": "Hangeul245.github.io",
         "url": "https://github.com/Hangeul245/Hangeul245.github.io",
@@ -100,8 +110,8 @@
         "language": "HTML",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-11-30",
-        "commits": 80
+        "pushedAt": "2026-12-01",
+        "commits": 81
       },
       {
         "name": "AIDR",
@@ -176,5 +186,5 @@
     ],
     "followers": 1
   },
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-02"
 }
