@@ -757,7 +757,7 @@ var CONFIG = {
       img.src = step ? F.walk : F.main;
       // 걸을 때마다 위로 3px씩 살짝 들썩이게 함
       img.style.transform = step ? 'translateY(-3px)' : 'translateY(0px)';
-    }, 1000); // 0.25초마다 발 교차 (속도 조절 가능)
+    }, 5000); 
   }
 
   // 걷기 애니메이션 중지 및 위치 초기화
@@ -785,14 +785,14 @@ var CONFIG = {
       img.src = F.attack;
       img.style.transform = 'translateX(6px)';
 
-      // 0.6초(600ms) 동안 공격 자세를 유지한 뒤 다시 가만히 서 있는 상태로 복귀
+  
       attackTimer = setTimeout(function () {
         img.src = F.main;
         img.style.transform = 'translateX(0px)';
         state = 'idle';
-      }, 500);
+      }, 2000);
     }
-    // (참고: 'attack' 동작이 진행 중일 때의 추가 클릭은 무시되어 모션이 꼬이지 않습니다)
+
   });
 })();
 
