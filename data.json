@@ -101,7 +101,17 @@
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-12-09",
-        "commits": 95
+        "commits": 97
+      },
+      {
+        "name": "Hangeul245",
+        "url": "https://github.com/Hangeul245/Hangeul245",
+        "description": "",
+        "language": "",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-09",
+        "commits": 4
       },
       {
         "name": "tention-minsu",
@@ -132,16 +142,6 @@
         "forks": 0,
         "pushedAt": "2026-11-27",
         "commits": 26
-      },
-      {
-        "name": "Hangeul245",
-        "url": "https://github.com/Hangeul245/Hangeul245",
-        "description": "",
-        "language": "",
-        "stars": 0,
-        "forks": 0,
-        "pushedAt": "2026-11-12",
-        "commits": 3
       },
       {
         "name": "Kapston",
