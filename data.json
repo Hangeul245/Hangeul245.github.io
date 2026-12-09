@@ -3,11 +3,11 @@
     "title": "안네의 디ㅈITㅓㄹ일기",
     "url": "https://hangeulsprogram.tistory.com/",
     "since": "2023-08-30",
-    "total": 71,
+    "total": 72,
     "categories": [
       {
         "name": "Project",
-        "count": 29
+        "count": 30
       },
       {
         "name": "Reversing",
@@ -39,6 +39,12 @@
       }
     ],
     "recent": [
+      {
+        "title": "개인 프로젝트 - AIDR(22: 스크립트&middot;매크로 검사기, 정상 판정 근거 로그)",
+        "url": "https://hangeulsprogram.tistory.com/78",
+        "date": "2026-12-09",
+        "category": "Project/AIDR"
+      },
       {
         "title": "개인 프로젝트 - AIDR(21: 작업 프로세스 재사용)",
         "url": "https://hangeulsprogram.tistory.com/77",
@@ -80,12 +86,6 @@
         "url": "https://hangeulsprogram.tistory.com/71",
         "date": "2026-12-01",
         "category": "Project/AIDR"
-      },
-      {
-        "title": "개인 프로젝트 - AIDR(18: 3주차 통합 점검)",
-        "url": "https://hangeulsprogram.tistory.com/70",
-        "date": "2026-11-29",
-        "category": "Project/AIDR"
       }
     ]
   },
@@ -100,18 +100,8 @@
         "language": "HTML",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-08",
-        "commits": 91
-      },
-      {
-        "name": "AIDR",
-        "url": "https://github.com/Hangeul245/AIDR",
-        "description": "AI 기반 통합 백신",
-        "language": "Python",
-        "stars": 0,
-        "forks": 0,
-        "pushedAt": "2026-12-07",
-        "commits": 24
+        "pushedAt": "2026-12-09",
+        "commits": 93
       },
       {
         "name": "tention-minsu",
@@ -120,8 +110,18 @@
         "language": "TypeScript",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-06",
-        "commits": 28
+        "pushedAt": "2026-12-09",
+        "commits": 30
+      },
+      {
+        "name": "AIDR",
+        "url": "https://github.com/Hangeul245/AIDR",
+        "description": "AI 기반 통합 백신",
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-09",
+        "commits": 25
       },
       {
         "name": "SCSP",
