@@ -757,7 +757,7 @@ var CONFIG = {
       img.src = step ? F.walk : F.main;
       // 걸을 때마다 위로 3px씩 살짝 들썩이게 함
       img.style.transform = step ? 'translateY(-3px)' : 'translateY(0px)';
-    }, 250); // 0.25초마다 발 교차 (속도 조절 가능)
+    }, 1000); // 0.25초마다 발 교차 (속도 조절 가능)
   }
 
   // 걷기 애니메이션 중지 및 위치 초기화
