@@ -379,7 +379,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
         <button class="q-btn" role="tab" aria-selected="true" aria-controls="q1" id="t1"><span class="cur">▶</span><span class="nm">SCSP</span><span class="tp"><span class="clear">CLEAR</span>2인 파티 · 2026.05</span></button>
         <button class="q-btn" role="tab" aria-selected="false" aria-controls="q2" id="t2" tabindex="-1"><span class="cur">▶</span><span class="nm">오픈마켓 보안 고도화 ★</span><span class="tp"><span class="clear">CLEAR</span>팀장 · 2026</span></button>
         <button class="q-btn" role="tab" aria-selected="false" aria-controls="q3" id="t3" tabindex="-1"><span class="cur">▶</span><span class="nm">프랜차이즈 IDC 구축 ★</span><span class="tp"><span class="clear">CLEAR</span>부트캠프 · 2026</span></button>
-        <button class="q-btn" role="tab" aria-selected="false" aria-controls="q4" id="t4" tabindex="-1"><span class="cur">▶</span><span class="nm">Kapston</span><span class="tp"><span class="clear">CLEAR</span>캡스톤 대회 · 2025</span></button>
+        <button class="q-btn" role="tab" aria-selected="false" aria-controls="q4" id="t4" tabindex="-1"><span class="cur">▶</span><span class="nm">랜섬웨어 차단 서비스</span><span class="tp"><span class="clear">CLEAR</span>캡스톤 · 팀장 · 2025</span></button>
         <p class="q-group">솔로 퀘스트 <span>3</span></p>
         <button class="q-btn" role="tab" aria-selected="false" aria-controls="q5" id="t5" tabindex="-1"><span class="cur">▶</span><span class="nm">커널 드라이버 수련</span><span class="tp"><span class="clear">CLEAR</span>솔로 · 2025.05</span></button>
         <button class="q-btn" role="tab" aria-selected="false" aria-controls="q6" id="t6" tabindex="-1"><span class="cur">▶</span><span class="nm">abex crackme 정복</span><span class="tp"><span class="clear">CLEAR</span>솔로 · 2023.11</span></button>
@@ -475,20 +475,21 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
 
 
         <article id="q4" role="tabpanel" aria-labelledby="t4" hidden>
-          <div class="q-type"><span>파티 퀘스트 · 대회</span><span>2025 · 중부대학교 정보보호학과 캡스톤 디자인 대회</span></div>
-          <h3>Kapston<small>클라우드 환경 랜섬웨어 차단 서비스</small></h3>
+          <div class="q-type"><span>파티 퀘스트 · 팀장</span><span>2025 · 중부대학교 정보보호학과 캡스톤 디자인 수업 · 팀 흰둥단</span></div>
+          <h3>클라우드 기반 랜섬웨어 차단 서비스<small>미끼 파일로 잡고, 커널에서 막고, 기록은 서버로</small></h3>
           <p class="q-story">랜섬웨어가 파일을 건드리는 순간을 커널에서 잡아내라. 드라이버부터 관리 서버까지 한 벌로.</p>
           <div>
             <p class="q-label">달성 목표</p>
             <ul class="objectives">
-              <li><span>Windows WDK로 <strong>파일 시스템 미니필터 드라이버</strong> 개발, 커널에서 파일 I/O 감시</span></li>
-              <li><span>PC에서 동작하는 C++ 에이전트 GUI 제작</span></li>
-              <li><span>Next.js · Prisma 웹 서버를 Docker Compose로 묶어 클라우드 배포 준비</span></li>
+              <li><span><strong>팀장</strong>: 주제 제안, 일정 관리, 회의록 정리</span></li>
+              <li><span>Windows WDK로 <strong>미니필터 드라이버</strong> 개발, 미끼 파일에 들어오는 쓰기를 커널에서 차단</span></li>
+              <li><span>드라이버와 통신 포트로 연결된 C++ 에이전트가 탐지 기록을 서버로 전송</span></li>
+              <li><span>팀: Flask · MySQL 서버와 Next.js 웹 대시보드로 탐지 기록 확인, Docker Compose로 배포 구성</span></li>
             </ul>
           </div>
           <div>
             <p class="q-label">획득 보상</p>
-            <div class="rewards"><span>C · C++</span><span>Windows WDK</span><span>Minifilter</span><span>Next.js</span><span>Prisma</span><span>Docker</span></div>
+            <div class="rewards"><span>C · C++</span><span>Windows WDK</span><span>Minifilter</span><span>Next.js</span><span>Flask</span><span>Docker</span></div>
           </div>
           <div class="q-foot">
             <div class="btns">
@@ -500,7 +501,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
 
         <article id="q5" role="tabpanel" aria-labelledby="t5" hidden>
           <div class="q-type"><span>솔로 퀘스트 · 시스템 해킹</span><span>2025.05 · 블로그 3편</span></div>
-          <h3>커널 드라이버 수련<small>Kapston에 들어가기 전, 혼자 파고든 Windows 커널의 기초</small></h3>
+          <h3>커널 드라이버 수련<small>캡스톤 프로젝트에 들어가기 전, 혼자 파고든 Windows 커널의 기초</small></h3>
           <p class="q-story">시스템 보안의 기초 중의 기초. 커널이 요청을 어떻게 드라이버에 넘기는지부터 이해하라.</p>
           <div>
             <p class="q-label">달성 목표</p>
@@ -589,7 +590,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
       <div class="ach"><span class="ico">L</span><div><h4>파티 리더</h4><p>2차 프로젝트 팀장으로 일정·업무 분배·통합을 맡음</p></div></div>
       <div class="ach"><span class="ico">×2</span><div><h4>루키의 귀환</h4><p>정보보호루키 밋업데이 2025 · 2026 연속 참석</p></div></div>
       <div class="ach" id="ach-blog"><span class="ico">40</span><div><h4>성실한 기록자</h4><p>블로그 글 40편 돌파, 현재 44편</p></div></div>
-      <div class="ach" id="ach-commit"><span class="ico">98</span><div><h4>커밋 장인</h4><p>한 저장소에 커밋 98회 (Kapston)</p></div></div>
+      <div class="ach" id="ach-commit"><span class="ico">98</span><div><h4>커밋 장인</h4><p>한 저장소에 커밋 98회 (캡스톤 랜섬웨어 차단 서비스)</p></div></div>
       <div class="ach"><span class="ico">6</span><div><h4>취약점 사냥꾼</h4><p>SCSP로 웹 취약점 6종 탐지</p></div></div>
       <div class="ach"><span class="ico">2</span><div><h4>자격증 수집가</h4><p>프로그래밍기능사 (2021) · OPIc IM (2026)</p></div></div>
       <div class="ach" id="ach-notion"><span class="ico">N</span><div><h4>노션 정리 완료</h4><p>공부 기록과 포트폴리오를 노션에 정리</p></div></div>
@@ -628,7 +629,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
         <div class="slots">
           <span class="slot" tabindex="0">Taint Analysis<span class="tip">획득처 · SCSP</span></span>
           <span class="slot" tabindex="0">웹 취약점 진단<span class="tip">획득처 · SCSP, 오픈마켓</span></span>
-          <span class="slot" tabindex="0">커널 드라이버<span class="tip">획득처 · 커널 수련, Kapston</span></span>
+          <span class="slot" tabindex="0">커널 드라이버<span class="tip">획득처 · 커널 수련, 캡스톤 프로젝트</span></span>
           <span class="slot" tabindex="0">리버싱<span class="tip">획득처 · abex crackme</span></span>
           <span class="slot" tabindex="0">패킷 분석<span class="tip">획득처 · 파이썬 네트워크 도구</span></span>
           <span class="slot" tabindex="0">Wazuh<span class="tip">획득처 · 부트캠프 1·2차</span></span>
@@ -652,7 +653,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
           <span class="slot" tabindex="0">Redis<span class="tip">획득처 · IDC 구축</span></span>
           <span class="slot" tabindex="0">WireGuard<span class="tip">획득처 · IDC 구축</span></span>
           <span class="slot" tabindex="0">ufw<span class="tip">획득처 · IDC 구축</span></span>
-          <span class="slot" tabindex="0">Docker<span class="tip">획득처 · Kapston</span></span>
+          <span class="slot" tabindex="0">Docker<span class="tip">획득처 · 캡스톤 프로젝트</span></span>
           <span class="slot" tabindex="0">AWS<span class="tip">획득처 · IDC 구축</span></span>
           <span class="slot" tabindex="0">VirtualBox · VMware<span class="tip">획득처 · 실습 환경 전반</span></span>
         </div>
@@ -660,7 +661,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
       <div>
         <h3>언어 무기 <span>5</span></h3>
         <div class="slots">
-          <span class="slot" tabindex="0">C · C++<span class="tip">획득처 · Kapston, C언어 수련</span></span>
+          <span class="slot" tabindex="0">C · C++<span class="tip">획득처 · 캡스톤 프로젝트, C언어 수련</span></span>
           <span class="slot" tabindex="0">TypeScript<span class="tip">획득처 · SCSP</span></span>
           <span class="slot" tabindex="0">JavaScript<span class="tip">획득처 · SCSP</span></span>
           <span class="slot" tabindex="0">Python<span class="tip">획득처 · 네트워크 도구, IDC 구축</span></span>
@@ -692,7 +693,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
       <li><span class="node">01</span><time>2021.10</time><span>프로그래밍기능사 취득</span></li>
       <li><span class="node">02</span><time>2023</time><span>중부대 정보보호학과 입학</span></li>
       <li><span class="node">03</span><time>2023.08</time><span>블로그 첫 기록</span></li>
-      <li><span class="node">04</span><time>2025</time><span>캡스톤 대회 Kapston 출품</span></li>
+      <li><span class="node">04</span><time>2025</time><span>캡스톤 랜섬웨어 차단 서비스 개발</span></li>
       <li><span class="node">05</span><time>2026.05</time><span>SCSP 개발</span></li>
       <li><span class="node">06</span><time>2026.09</time><span>KDT 인프라 보안 수료 · 우수 2회</span></li>
       <li><span class="node">NOW</span><time>2026.10</time><span>OPIc IM 취득</span></li>
