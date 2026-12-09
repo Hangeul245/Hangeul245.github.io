@@ -239,6 +239,8 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
 
 /* 추가: 레벨업 D-day, 퀘스트 묶음, GitHub 창고 */
 .portrait .lvup { font-family: var(--px); font-size: 11px; color: var(--gold); text-align: center; margin-top: 6px; }
+.portrait .title { font-family: var(--px); font-size: 12px; color: var(--text); text-align: center; margin-top: 6px; }
+.portrait .title b { color: var(--gold); font-weight: normal; }
 .q-group { font-family: var(--px); font-size: 11px; color: var(--muted); letter-spacing: .06em; padding: 10px 12px 2px; display: flex; justify-content: space-between; }
 .q-group:not(:first-child) { margin-top: 8px; border-top: 2px dotted var(--line); padding-top: 14px; }
 .q-group span { color: var(--leaf); }
@@ -251,7 +253,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
 .r-meta { font-family: var(--px); font-size: 11px; color: var(--leaf); white-space: nowrap; }
 @media (max-width: 900px) {
   .q-group { display: none; }
-  .portrait .lvup { text-align: left; }
+  .portrait .lvup, .portrait .title { text-align: left; }
   .saves { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
@@ -309,6 +311,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
       <div>
         <h1 class="name">임한글</h1>
         <p class="lv"><span data-lv>LV.21</span> · 보안 엔지니어</p>
+        <p class="title">칭호 <b>「끊임없는 탐구자」</b></p>
         <p class="lvup" id="lvup">다음 레벨업까지 D-351</p>
       </div>
     </div>
@@ -328,7 +331,7 @@ footer { padding: 40px 0 48px; display: flex; justify-content: space-between; ga
       <div class="dialog" id="dialog" role="button" tabindex="0" aria-label="대화 넘기기">
         <span class="speaker">임한글</span>
         <p class="line" id="line" aria-live="polite">제 진로를 바꾼 건 악성 프로그램 하나였습니다.</p>
-        <span class="next"><span id="page">1/4</span><b>▼</b></span>
+        <span class="next"><span id="page">1/5</span><b>▼</b></span>
       </div>
     </div>
   </section>
@@ -786,9 +789,10 @@ var CONFIG = {
 (function () {
   var lines = [
     '제 진로를 바꾼 건 악성 프로그램 하나였습니다.',
-    '그날 멈춘 화면 앞에서 정했어요. 다음엔 제가 먼저 찾아내겠다고요.',
-    '판단은 제가, 속도는 AI가. 로그 속 위협을 직접 읽고, AI를 무기로 활용하는 법을 익히고 있습니다.',
-    '그 다짐이 어디까지 왔는지, 아래 퀘스트 로그에서 확인해 주세요.'
+    '그날 멈춘 화면 앞에서 정했습니다. 다음엔 제가 먼저 찾아내겠다고.',
+    '그 뒤로 리버싱, 커널, 인프라, 소스코드 분석까지 궁금한 건 직접 만들어 보며 파고들었습니다.',
+    '지금은 AI로 처음 보는 악성코드까지 잡는 백신을 만들고 있습니다.',
+    '끊임없이 탐구하고 발전하는 임한글입니다.'
   ];
   var box = document.getElementById('dialog'), el = document.getElementById('line'), pg = document.getElementById('page');
   var i = 0, timer = null, typing = false;
