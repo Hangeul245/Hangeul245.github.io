@@ -94,6 +94,16 @@
     "publicRepos": 9,
     "repos": [
       {
+        "name": "tention-minsu",
+        "url": "https://github.com/Hangeul245/tention-minsu",
+        "description": "억텐민수 - 억텐션 컨텐츠 내 경로 손민수 하기",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-10",
+        "commits": 33
+      },
+      {
         "name": "Hangeul245.github.io",
         "url": "https://github.com/Hangeul245/Hangeul245.github.io",
         "description": "포트폴리오",
@@ -101,7 +111,7 @@
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-12-09",
-        "commits": 130
+        "commits": 131
       },
       {
         "name": "Hangeul245",
@@ -112,16 +122,6 @@
         "forks": 0,
         "pushedAt": "2026-12-09",
         "commits": 5
-      },
-      {
-        "name": "tention-minsu",
-        "url": "https://github.com/Hangeul245/tention-minsu",
-        "description": "억텐민수 - 억텐션 컨텐츠 내 경로 손민수 하기",
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushedAt": "2026-12-09",
-        "commits": 30
       },
       {
         "name": "AIDR",
@@ -184,7 +184,7 @@
         "commits": 2
       }
     ],
-    "followers": 2
+    "followers": 1
   },
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-11"
 }
