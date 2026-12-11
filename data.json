@@ -100,8 +100,18 @@
         "language": "TypeScript",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-10",
-        "commits": 33
+        "pushedAt": "2026-12-11",
+        "commits": 36
+      },
+      {
+        "name": "AIDR",
+        "url": "https://github.com/Hangeul245/AIDR",
+        "description": "AI 기반 통합 백신",
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-11",
+        "commits": 27
       },
       {
         "name": "Hangeul245.github.io",
@@ -110,8 +120,8 @@
         "language": "HTML",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-09",
-        "commits": 131
+        "pushedAt": "2026-12-11",
+        "commits": 132
       },
       {
         "name": "Hangeul245",
@@ -122,16 +132,6 @@
         "forks": 0,
         "pushedAt": "2026-12-09",
         "commits": 5
-      },
-      {
-        "name": "AIDR",
-        "url": "https://github.com/Hangeul245/AIDR",
-        "description": "AI 기반 통합 백신",
-        "language": "Python",
-        "stars": 0,
-        "forks": 0,
-        "pushedAt": "2026-12-09",
-        "commits": 25
       },
       {
         "name": "SCSP",
@@ -186,5 +186,5 @@
     ],
     "followers": 1
   },
-  "updatedAt": "2026-12-11"
+  "updatedAt": "2026-12-12"
 }
