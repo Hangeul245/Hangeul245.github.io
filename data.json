@@ -3,12 +3,8 @@
     "title": "안네의 디ㅈITㅓㄹ일기",
     "url": "https://hangeulsprogram.tistory.com/",
     "since": "2023-08-30",
-    "total": 72,
+    "total": 74,
     "categories": [
-      {
-        "name": "Project",
-        "count": 30
-      },
       {
         "name": "Reversing",
         "count": 11
@@ -16,6 +12,10 @@
       {
         "name": "C언어",
         "count": 9
+      },
+      {
+        "name": "Project",
+        "count": 7
       },
       {
         "name": "Linux",
@@ -39,6 +39,18 @@
       }
     ],
     "recent": [
+      {
+        "title": "개인 프로젝트 - 억텐민수(4: 전체 영상, 카테고리, 티맵)",
+        "url": "https://hangeulsprogram.tistory.com/80",
+        "date": "2026-12-11",
+        "category": "Project"
+      },
+      {
+        "title": "개인 프로젝트 - AIDR(23: AppContainer 실행기, Job Object)",
+        "url": "https://hangeulsprogram.tistory.com/79",
+        "date": "2026-12-11",
+        "category": "Project/AIDR"
+      },
       {
         "title": "개인 프로젝트 - AIDR(22: 스크립트&middot;매크로 검사기, 정상 판정 근거 로그)",
         "url": "https://hangeulsprogram.tistory.com/78",
@@ -74,18 +86,6 @@
         "url": "https://hangeulsprogram.tistory.com/73",
         "date": "2026-12-02",
         "category": "Project"
-      },
-      {
-        "title": "2026 ACDC - 보안 제품 전시",
-        "url": "https://hangeulsprogram.tistory.com/72",
-        "date": "2026-12-01",
-        "category": "세미나"
-      },
-      {
-        "title": "개인 프로젝트 - AIDR(19: 판정 엔진과 격리/복구)",
-        "url": "https://hangeulsprogram.tistory.com/71",
-        "date": "2026-12-01",
-        "category": "Project/AIDR"
       }
     ]
   },
@@ -93,6 +93,16 @@
     "user": "Hangeul245",
     "publicRepos": 9,
     "repos": [
+      {
+        "name": "Hangeul245.github.io",
+        "url": "https://github.com/Hangeul245/Hangeul245.github.io",
+        "description": "포트폴리오",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-12",
+        "commits": 133
+      },
       {
         "name": "tention-minsu",
         "url": "https://github.com/Hangeul245/tention-minsu",
@@ -112,16 +122,6 @@
         "forks": 0,
         "pushedAt": "2026-12-11",
         "commits": 27
-      },
-      {
-        "name": "Hangeul245.github.io",
-        "url": "https://github.com/Hangeul245/Hangeul245.github.io",
-        "description": "포트폴리오",
-        "language": "HTML",
-        "stars": 0,
-        "forks": 0,
-        "pushedAt": "2026-12-11",
-        "commits": 132
       },
       {
         "name": "Hangeul245",
