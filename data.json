@@ -3,8 +3,12 @@
     "title": "안네의 디ㅈITㅓㄹ일기",
     "url": "https://hangeulsprogram.tistory.com/",
     "since": "2023-08-30",
-    "total": 74,
+    "total": 75,
     "categories": [
+      {
+        "name": "Project",
+        "count": 33
+      },
       {
         "name": "Reversing",
         "count": 11
@@ -12,10 +16,6 @@
       {
         "name": "C언어",
         "count": 9
-      },
-      {
-        "name": "Project",
-        "count": 7
       },
       {
         "name": "Linux",
@@ -39,6 +39,12 @@
       }
     ],
     "recent": [
+      {
+        "title": "개인 프로젝트 - AIDR(24: 하네스, 감독자, 이중 LLM)",
+        "url": "https://hangeulsprogram.tistory.com/81",
+        "date": "2026-12-13",
+        "category": "Project/AIDR"
+      },
       {
         "title": "개인 프로젝트 - 억텐민수(4: 전체 영상, 카테고리, 티맵)",
         "url": "https://hangeulsprogram.tistory.com/80",
@@ -80,12 +86,6 @@
         "url": "https://hangeulsprogram.tistory.com/74",
         "date": "2026-12-02",
         "category": "Project"
-      },
-      {
-        "title": "개인 프로젝트 - 억텐민수",
-        "url": "https://hangeulsprogram.tistory.com/73",
-        "date": "2026-12-02",
-        "category": "Project"
       }
     ]
   },
@@ -94,6 +94,16 @@
     "publicRepos": 9,
     "repos": [
       {
+        "name": "tention-minsu",
+        "url": "https://github.com/Hangeul245/tention-minsu",
+        "description": "억텐민수 - 억텐션 컨텐츠 내 경로 손민수 하기",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-12",
+        "commits": 37
+      },
+      {
         "name": "Hangeul245.github.io",
         "url": "https://github.com/Hangeul245/Hangeul245.github.io",
         "description": "포트폴리오",
@@ -101,17 +111,7 @@
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-12-12",
-        "commits": 133
-      },
-      {
-        "name": "tention-minsu",
-        "url": "https://github.com/Hangeul245/tention-minsu",
-        "description": "억텐민수 - 억텐션 컨텐츠 내 경로 손민수 하기",
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushedAt": "2026-12-11",
-        "commits": 36
+        "commits": 134
       },
       {
         "name": "AIDR",
@@ -186,5 +186,5 @@
     ],
     "followers": 1
   },
-  "updatedAt": "2026-12-12"
+  "updatedAt": "2026-12-13"
 }
