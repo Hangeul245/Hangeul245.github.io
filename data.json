@@ -101,7 +101,7 @@
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-12-16",
-        "commits": 40
+        "commits": 41
       },
       {
         "name": "Hangeul245.github.io",
@@ -110,8 +110,8 @@
         "language": "HTML",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-15",
-        "commits": 138
+        "pushedAt": "2026-12-16",
+        "commits": 139
       },
       {
         "name": "AIDR",
@@ -186,5 +186,5 @@
     ],
     "followers": 1
   },
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-17"
 }
