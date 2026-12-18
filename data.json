@@ -3,11 +3,11 @@
     "title": "안네의 디ㅈITㅓㄹ일기",
     "url": "https://hangeulsprogram.tistory.com/",
     "since": "2023-08-30",
-    "total": 79,
+    "total": 80,
     "categories": [
       {
         "name": "Project",
-        "count": 37
+        "count": 38
       },
       {
         "name": "Reversing",
@@ -39,6 +39,12 @@
       }
     ],
     "recent": [
+      {
+        "title": "개인 프로젝트 - AIDR(28: 기획 검토, 출력 쪽 감시, YARA Forge, 큰 파일)",
+        "url": "https://hangeulsprogram.tistory.com/86",
+        "date": "2026-12-19",
+        "category": "Project/AIDR"
+      },
       {
         "title": "개인 프로젝트 - AIDR(27: ADR 두 개, 대시보드 2차, 인젝션 테스트 세트)",
         "url": "https://hangeulsprogram.tistory.com/85",
@@ -80,12 +86,6 @@
         "url": "https://hangeulsprogram.tistory.com/79",
         "date": "2026-12-11",
         "category": "Project/AIDR"
-      },
-      {
-        "title": "개인 프로젝트 - AIDR(22: 스크립트&middot;매크로 검사기, 정상 판정 근거 로그)",
-        "url": "https://hangeulsprogram.tistory.com/78",
-        "date": "2026-12-09",
-        "category": "Project/AIDR"
       }
     ]
   },
@@ -101,7 +101,7 @@
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-12-18",
-        "commits": 144
+        "commits": 145
       },
       {
         "name": "tention-minsu",
@@ -186,5 +186,5 @@
     ],
     "followers": 1
   },
-  "updatedAt": "2026-12-18"
+  "updatedAt": "2026-12-19"
 }
