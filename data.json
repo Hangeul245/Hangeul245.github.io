@@ -94,14 +94,14 @@
     "publicRepos": 9,
     "repos": [
       {
-        "name": "Hangeul245.github.io",
-        "url": "https://github.com/Hangeul245/Hangeul245.github.io",
-        "description": "포트폴리오",
-        "language": "HTML",
+        "name": "AIDR",
+        "url": "https://github.com/Hangeul245/AIDR",
+        "description": "AI 기반 통합 백신",
+        "language": "Python",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-28",
-        "commits": 174
+        "pushedAt": "2026-12-29",
+        "commits": 57
       },
       {
         "name": "tention-minsu",
@@ -110,18 +110,18 @@
         "language": "TypeScript",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-28",
-        "commits": 55
+        "pushedAt": "2026-12-29",
+        "commits": 56
       },
       {
-        "name": "AIDR",
-        "url": "https://github.com/Hangeul245/AIDR",
-        "description": "AI 기반 통합 백신",
-        "language": "Python",
+        "name": "Hangeul245.github.io",
+        "url": "https://github.com/Hangeul245/Hangeul245.github.io",
+        "description": "포트폴리오",
+        "language": "HTML",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-23",
-        "commits": 55
+        "pushedAt": "2026-12-29",
+        "commits": 175
       },
       {
         "name": "Hangeul245",
