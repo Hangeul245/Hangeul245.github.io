@@ -101,7 +101,17 @@
         "stars": 0,
         "forks": 0,
         "pushedAt": "2026-12-29",
-        "commits": 57
+        "commits": 59
+      },
+      {
+        "name": "Hangeul245.github.io",
+        "url": "https://github.com/Hangeul245/Hangeul245.github.io",
+        "description": "포트폴리오",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2026-12-29",
+        "commits": 176
       },
       {
         "name": "tention-minsu",
@@ -112,16 +122,6 @@
         "forks": 0,
         "pushedAt": "2026-12-29",
         "commits": 56
-      },
-      {
-        "name": "Hangeul245.github.io",
-        "url": "https://github.com/Hangeul245/Hangeul245.github.io",
-        "description": "포트폴리오",
-        "language": "HTML",
-        "stars": 0,
-        "forks": 0,
-        "pushedAt": "2026-12-29",
-        "commits": 175
       },
       {
         "name": "Hangeul245",
@@ -186,5 +186,5 @@
     ],
     "followers": 1
   },
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-30"
 }
