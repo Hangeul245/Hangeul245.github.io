@@ -3,11 +3,11 @@
     "title": "안네의 디ㅈITㅓㄹ일기",
     "url": "https://hangeulsprogram.tistory.com/",
     "since": "2023-08-30",
-    "total": 83,
+    "total": 84,
     "categories": [
       {
         "name": "Project",
-        "count": 41
+        "count": 42
       },
       {
         "name": "Reversing",
@@ -39,6 +39,12 @@
       }
     ],
     "recent": [
+      {
+        "title": "개인 프로젝트 - AIDR(32: 통합 테스트, 앱, 설치 프로그램)",
+        "url": "https://hangeulsprogram.tistory.com/90",
+        "date": "2027-01-01",
+        "category": "Project/AIDR"
+      },
       {
         "title": "개인 프로젝트 - AIDR(31: 실행 직전에 막기, Minifilter)",
         "url": "https://hangeulsprogram.tistory.com/89",
@@ -80,12 +86,6 @@
         "url": "https://hangeulsprogram.tistory.com/83",
         "date": "2026-12-15",
         "category": "Project/AIDR"
-      },
-      {
-        "title": "개인 프로젝트 - AIDR(25: 호출 예산, 캐시, 근거 인용, 사용자 리포트)",
-        "url": "https://hangeulsprogram.tistory.com/82",
-        "date": "2026-12-14",
-        "category": "Project/AIDR"
       }
     ]
   },
@@ -94,14 +94,14 @@
     "publicRepos": 9,
     "repos": [
       {
-        "name": "tention-minsu",
-        "url": "https://github.com/Hangeul245/tention-minsu",
-        "description": "억텐민수 - 억텐션 컨텐츠 내 경로 손민수 하기",
-        "language": "TypeScript",
+        "name": "AIDR",
+        "url": "https://github.com/Hangeul245/AIDR",
+        "description": "AI 기반 통합 백신",
+        "language": "Python",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2027-01-01",
-        "commits": 59
+        "pushedAt": "2027-01-02",
+        "commits": 80
       },
       {
         "name": "Hangeul245.github.io",
@@ -111,17 +111,17 @@
         "stars": 0,
         "forks": 0,
         "pushedAt": "2027-01-01",
-        "commits": 181
+        "commits": 182
       },
       {
-        "name": "AIDR",
-        "url": "https://github.com/Hangeul245/AIDR",
-        "description": "AI 기반 통합 백신",
-        "language": "Python",
+        "name": "tention-minsu",
+        "url": "https://github.com/Hangeul245/tention-minsu",
+        "description": "억텐민수 - 억텐션 컨텐츠 내 경로 손민수 하기",
+        "language": "TypeScript",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2026-12-31",
-        "commits": 65
+        "pushedAt": "2027-01-01",
+        "commits": 59
       },
       {
         "name": "Hangeul245",
@@ -186,5 +186,5 @@
     ],
     "followers": 1
   },
-  "updatedAt": "2027-01-01"
+  "updatedAt": "2027-01-02"
 }
