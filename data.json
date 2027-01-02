@@ -94,6 +94,16 @@
     "publicRepos": 9,
     "repos": [
       {
+        "name": "tention-minsu",
+        "url": "https://github.com/Hangeul245/tention-minsu",
+        "description": "억텐민수 - 억텐션 컨텐츠 내 경로 손민수 하기",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushedAt": "2027-01-02",
+        "commits": 61
+      },
+      {
         "name": "AIDR",
         "url": "https://github.com/Hangeul245/AIDR",
         "description": "AI 기반 통합 백신",
@@ -101,7 +111,7 @@
         "stars": 0,
         "forks": 0,
         "pushedAt": "2027-01-02",
-        "commits": 80
+        "commits": 82
       },
       {
         "name": "Hangeul245.github.io",
@@ -110,18 +120,8 @@
         "language": "HTML",
         "stars": 0,
         "forks": 0,
-        "pushedAt": "2027-01-01",
-        "commits": 182
-      },
-      {
-        "name": "tention-minsu",
-        "url": "https://github.com/Hangeul245/tention-minsu",
-        "description": "억텐민수 - 억텐션 컨텐츠 내 경로 손민수 하기",
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushedAt": "2027-01-01",
-        "commits": 59
+        "pushedAt": "2027-01-02",
+        "commits": 183
       },
       {
         "name": "Hangeul245",
